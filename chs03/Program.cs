@@ -8,6 +8,9 @@
             int pages = 300;
             double p = pages;
             Console.WriteLine(p);
+            //2nd answer
+            double price = 49.99;
+            Console.WriteLine((int)price);
 
         }
     }
