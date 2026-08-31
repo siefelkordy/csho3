@@ -27,6 +27,10 @@
             {
                 Console.WriteLine("Invalid number");
             }
+            //5th answer
+            pages = 464;
+            Console.WriteLine(pages.ToString());
+            Console.WriteLine(pages.GetType());
 
         }
     }
