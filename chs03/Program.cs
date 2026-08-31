@@ -4,7 +4,11 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            //1st answer
+            int pages = 300;
+            double p = pages;
+            Console.WriteLine(p);
+
         }
     }
 }
