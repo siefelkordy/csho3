@@ -31,6 +31,13 @@
             pages = 464;
             Console.WriteLine(pages.ToString());
             Console.WriteLine(pages.GetType());
+            //6th answer
+            //Boxing
+            int copies = 100;
+            object obj = copies;
+            //Unboxing
+            int copies2 = (int)obj;
+            Console.WriteLine(copies2);
 
         }
     }
