@@ -11,6 +11,10 @@
             //2nd answer
             double price = 49.99;
             Console.WriteLine((int)price);
+            //3rd answer
+            string pagesText = "464";
+            int n =  Convert.ToInt32(pagesText);
+            Console.WriteLine(n);
 
         }
     }
