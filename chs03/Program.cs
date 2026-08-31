@@ -15,6 +15,18 @@
             string pagesText = "464";
             int n =  Convert.ToInt32(pagesText);
             Console.WriteLine(n);
+            //4th answer
+            string yearText = "2023";
+            Console.WriteLine(int.Parse(yearText));
+            string badText = "abc";
+            if(int.TryParse(badText, out int result))
+            {
+                Console.WriteLine(result);
+            }
+            else
+            {
+                Console.WriteLine("Invalid number");
+            }
 
         }
     }
