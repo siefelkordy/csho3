@@ -38,6 +38,15 @@
             //Unboxing
             int copies2 = (int)obj;
             Console.WriteLine(copies2);
+            //7th answer
+            if (pages > 300)
+            {
+                Console.WriteLine("Long Book");
+            }
+            else
+            {
+                Console.WriteLine("Short Book");
+            }
 
         }
     }
