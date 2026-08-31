@@ -47,6 +47,16 @@
             {
                 Console.WriteLine("Short Book");
             }
+            //8th answer
+            bool isAvailable = true;
+            if (isAvailable && pages > 300)
+            {
+                Console.WriteLine("You can borrow this book");
+            }
+            else
+            {
+                Console.WriteLine("Book is not available");
+            }
 
         }
     }
